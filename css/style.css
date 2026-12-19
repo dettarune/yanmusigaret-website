@@ -106,23 +106,3 @@ td:first-child{font-weight:600}
 .warn{border:1.5px solid #d9cfc5;padding:14px 18px;margin-bottom:22px;font-weight:600;color:#fff}
 .foot small{opacity:.75}
 
-/* ---------- Layar kecil ---------- */
-@media (max-width:980px){
-  .site-header{height:64px}
-  .menu-btn{display:block}
-  .age{display:none}
-  .tools .pill{display:none}
-  nav{position:fixed;top:64px;left:0;right:0;flex-direction:column;gap:0;background:rgba(18,13,11,.97);padding:8px var(--gutter) 24px;transform:translateY(-130%);transition:transform .3s;z-index:-1}
-  nav.open{transform:none}
-  nav a{font-size:1rem;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-  .block{padding:72px var(--gutter)}
-  .cols,.prod,.foot-grid{grid-template-columns:1fr;gap:36px}
-  .prod img{max-width:240px}
-  .news div{grid-template-columns:1fr;gap:2px}
-  .scroll-cue{display:none}
-  .hero-content{padding-bottom:64px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .hero-content>*{animation:none}
-}

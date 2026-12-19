@@ -48,7 +48,7 @@
     'scroll': 'Scroll to explore',
     'about.h': 'About Yanmu',
     'about.p1': 'PT Yanmu Kretek Nusantara has made kretek in Kudus since 1978. From a home business with ten rollers, more than a thousand people now work with us, most of them from Kudus and the surrounding area.',
-    'about.p2': 'Our tobacco comes from partner farmers in Temanggung, Kendal, and Lombok, and every batch of raw material is tested in our laboratory before processing.',
+
     'f.founded': 'Founded', 'f.staff': 'Employees', 'f.products': 'Products',
     'prod.h': 'Products',
     't.product': 'Product', 't.type': 'Type', 't.pack': 'Contents',
