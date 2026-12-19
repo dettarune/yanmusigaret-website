@@ -55,3 +55,62 @@ nav a[aria-current]{color:var(--gold)}
   .js .rv,.js .hero-content>*,.js .site-header,.js .scroll-cue{opacity:1;transform:none;transition:none;animation:none}
   .block h2::after{transform:none;transition:none}
 }
+
+/* ===================== RESPONSIF ===================== */
+body{overflow-x:clip}
+.nav-contact{display:none}
+
+/* Tablet & HP: menu jadi hamburger */
+@media (max-width:1080px){
+  .menu-btn{display:block}
+  .site-header:has(#nav.open){background:rgba(18,13,11,.97)}
+  nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px var(--gutter) 20px;background:rgba(18,13,11,.97);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s,transform .3s,visibility .3s}
+  nav.open{opacity:1;visibility:visible;transform:none}
+  nav a{padding:16px 0;font-size:1rem;border-bottom:1px solid rgba(255,255,255,.12)}
+  nav a::after{display:none}
+  nav a[aria-current]{color:var(--gold)}
+}
+
+@media (max-width:900px){
+  .cols{grid-template-columns:1fr;gap:36px}
+  .prod{grid-template-columns:1fr;gap:36px}
+  .prod img{width:min(100%,260px)}
+  .foot-grid{gap:32px}
+}
+
+@media (max-width:700px){
+  .site-header{height:64px;gap:12px}
+  .site-header.solid{height:56px}
+  .logo img{height:24px}
+  .tools{gap:12px}
+  .tools>.pill{display:none}
+  nav .nav-contact{display:block;color:var(--gold);border-bottom:0}
+  .hero-content{padding-bottom:max(56px,env(safe-area-inset-bottom))}
+  .eyebrow{margin-bottom:24px}
+  .hero-sub{margin-top:26px}
+  .scroll-cue{display:none}
+  .block{padding:72px var(--gutter)}
+  .block h2{margin-bottom:24px}
+  .foot{padding:56px var(--gutter) 28px}
+  .foot-grid{grid-template-columns:1fr}
+  table{min-width:0}
+  th,td{padding:12px 10px 12px 0;font-size:.88rem}
+  .gate-box h1{font-size:1.25rem}
+}
+
+@media (max-width:480px){
+  .age{display:none}
+  .gate-btns{flex-direction:column}
+  .gate-btns .pill{width:100%;justify-content:center}
+  .splash-logo img{height:28px}
+  .splash-stem{height:44px}
+  .splash-tag{font-size:.6rem;letter-spacing:.26em;gap:.6em}
+  .splash-line{width:0}
+  @keyframes line{to{width:90px}}
+}
+
+/* HP posisi landscape / layar pendek */
+@media (max-height:520px){
+  .hero{min-height:560px}
+  #splash{align-items:center}
+}
