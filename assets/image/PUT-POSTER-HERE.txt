@@ -1,0 +1,1 @@
+Opsional: hero-poster.jpg (frame pertama video) untuk tampilan saat video belum termuat.

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yanmu Sigaret – Bertumbuh Bersama Yanmu</title>
+<meta name="description" content="Situs resmi PT Yanmu Kretek Nusantara, produsen sigaret kretek di Kudus sejak 1978. Khusus untuk perokok dewasa usia 21 tahun ke atas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-box">
+    <img src="assets/image/logo.png" alt="Yanmu" class="gate-logo">
+    <h1 id="gate-title" data-i18n="gate.h">Situs ini khusus untuk perokok dewasa</h1>
+    <p data-i18n="gate.p">Anda harus berusia 21 tahun atau lebih untuk melanjutkan.</p>
+    <div class="gate-btns">
+      <button type="button" class="pill solid" id="yes" data-i18n="gate.yes">Saya 21 tahun atau lebih</button>
+      <button type="button" class="pill" id="no" data-i18n="gate.no">Saya di bawah 21 tahun</button>
+    </div>
+    <p id="deny" data-i18n="gate.deny">Maaf, Anda belum dapat mengakses situs ini.</p>
+  </div>
+</div>
+
+<header class="site-header" id="header">
+  <a class="logo" href="#top" aria-label="Yanmu"><img src="assets/image/logo.png" alt="Yanmu"></a>
+  <nav id="nav" aria-label="Menu utama">
+    <a href="#tentang" data-i18n="nav.about">Tentang Kami</a>
+    <a href="#produk" data-i18n="nav.products">Produk</a>
+    <a href="#media" data-i18n="nav.media">Media dan Publikasi</a>
+    <a href="#karir" data-i18n="nav.career">Karir</a>
+  </nav>
+  <div class="tools">
+    <span class="age">21+</span>
+    <div class="lang" role="group" aria-label="Bahasa / Language">
+      <button type="button" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="pill ghost" href="#kontak"><span data-i18n="btn.contact">Hubungi Kami</span> <i aria-hidden="true">↗</i></a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/image/hero-poster.jpg">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Yanmu Sigaret</p>
+      <h1 data-i18n="hero.title">Bertumbuh Bersama Yanmu</h1>
+      <p class="hero-sub"><span data-i18n="hero.sub1">Menjaga racikan, melinting dengan tangan sendiri</span><br><span data-i18n="hero.sub2">Sejak tahun 1978, bekerja dengan jujur dan telaten.</span></p>
+    </div>
+    <a class="scroll-cue" href="#tentang" data-i18n="scroll">Gulir untuk menjelajah</a>
+  </section>
+
+  <section class="block" id="tentang">
+    <h2 data-i18n="about.h">Tentang Yanmu</h2>
+    <div class="cols">
+      <div>
+        <p data-i18n="about.p1">PT Yanmu Kretek Nusantara membuat kretek di Kudus sejak 1978. Dari usaha rumahan dengan sepuluh pekerja linting, kini lebih dari seribu orang bekerja bersama kami, sebagian besar warga Kudus dan sekitarnya.</p>
+        <p data-i18n="about.p2">Tembakau kami berasal dari petani mitra di Temanggung, Kendal, dan Lombok, dan setiap partai bahan baku diperiksa di laboratorium kami sebelum diolah.</p>
+      </div>
+      <dl class="facts">
+        <div><dt data-i18n="f.founded">Berdiri</dt><dd>1978</dd></div>
+        <div><dt data-i18n="f.staff">Karyawan</dt><dd>1.250</dd></div>
+        <div><dt data-i18n="f.products">Produk</dt><dd>6</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block alt" id="produk">
+    <h2 data-i18n="prod.h">Produk</h2>
+    <div class="prod">
+      <img src="assets/image/bungkus-yanmu.png" alt="Kemasan Yanmu kretek tangan 12 batang" loading="lazy">
+      <div>
+        <div class="tbl">
+          <table>
+            <thead><tr><th data-i18n="t.product">Produk</th><th data-i18n="t.type">Jenis</th><th data-i18n="t.pack">Isi</th></tr></thead>
+            <tbody>
+              <tr><td>Yanmu Legenda</td><td data-i18n="type.skt">Kretek tangan, tanpa filter</td><td data-i18n="n12">12 batang</td></tr>
+              <tr><td>Yanmu Klasik</td><td data-i18n="type.skm">Kretek mesin, filter</td><td data-i18n="n12">12 batang</td></tr>
+              <tr><td>Yanmu Emas</td><td data-i18n="type.skm">Kretek mesin, filter</td><td data-i18n="n16">16 batang</td></tr>
+              <tr><td>Yanmu Linting</td><td data-i18n="type.skt">Kretek tangan, tanpa filter</td><td data-i18n="n12">12 batang</td></tr>
+              <tr><td>Yanmu Cengkih Hitam</td><td data-i18n="type.skt">Kretek tangan, tanpa filter</td><td data-i18n="n12">12 batang</td></tr>
+              <tr><td>Yanmu Merah</td><td data-i18n="type.skm">Kretek mesin, filter</td><td data-i18n="n20">20 batang</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" data-i18n="prod.note">Seluruh produk hanya untuk perokok dewasa usia 21 tahun ke atas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="media">
+    <h2 data-i18n="media.h">Media dan Publikasi</h2>
+    <div class="news">
+      <div><time>12 Nov 2026</time><span data-i18n="c.award">Penghargaan</span><b data-i18n="n1">Yanmu pertahankan sertifikat akreditasi laboratorium pengujian</b></div>
+      <div><time>3 Sep 2026</time><span>CSR</span><b data-i18n="n2">Beasiswa Yanmu untuk 100 pelajar Kabupaten Kudus</b></div>
+      <div><time>20 Jun 2026</time><span data-i18n="c.partner">Kemitraan</span><b data-i18n="n3">Panen raya mitra petani tembakau di Temanggung berjalan baik</b></div>
+    </div>
+  </section>
+
+  <section class="block alt" id="karir">
+    <h2 data-i18n="career.h">Karir</h2>
+    <div class="cols">
+      <p><span data-i18n="career.p">Kirim CV dan surat lamaran dengan menyebut posisi yang Anda lamar. Proses seleksi tidak dipungut biaya apa pun.</span> <a href="mailto:karir@yanmu.co.id"><b>karir@yanmu.co.id</b></a></p>
+      <p class="warnbox" data-i18n="career.warn">Waspada penipuan. Yanmu tidak pernah meminta uang dalam proses rekrutmen.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="kontak">
+  <div class="foot-grid">
+    <div>
+      <img src="assets/image/logo.png" alt="Yanmu" class="foot-logo">
+      <p>PT Yanmu Kretek Nusantara</p>
+    </div>
+    <div>
+      <h3 data-i18n="contact.h">Kontak</h3>
+      <p>Jl. Raya Kudus–Jepara Km 4<br>Kudus, Jawa Tengah 59347<br>(0291) 555 0123<br>info@yanmu.co.id</p>
+    </div>
+  </div>
+  <p class="warn" data-i18n="warn">PERINGATAN: MEROKOK DAPAT MENYEBABKAN KANKER, SERANGAN JANTUNG, IMPOTENSI, DAN GANGGUAN KEHAMILAN DAN JANIN.</p>
+  <small>© 2026 PT Yanmu Kretek Nusantara. <span data-i18n="rights">Seluruh hak cipta dilindungi.</span></small>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+//s
+</html>
