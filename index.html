@@ -2,26 +2,31 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.className+=" js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yanmu Sigaret – Bertumbuh Bersama Yanmu</title>
 <meta name="description" content="Situs resmi PT Yanmu Kretek Nusantara, produsen sigaret kretek di Kudus sejak 1978. Khusus untuk perokok dewasa usia 21 tahun ke atas.">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/fx.css">
 </head>
 <body>
 
+<!-- Splash screen: logo kecil + tagline, tampil sebentar lalu naik ke atas -->
 <div id="splash" aria-hidden="true">
   <div class="splash-inner">
-    <div class="splash-stem"></div>
     <div class="splash-logo"><img src="assets/image/logo.png" alt=""></div>
-    <p class="splash-tag"><span>Bertumbuh</span><span>Bersama</span><span>Yanmu</span></p>
-    <div class="splash-line"></div>
+    <span class="splash-line"></span>
+    <p class="splash-tag" id="splashTag">Bertumbuh Bersama Yanmu</p>
   </div>
 </div>
+
+<nav class="dots" id="dots" aria-label="Halaman">
+  <button type="button" data-go="top" aria-label="Beranda"></button>
+  <button type="button" data-go="tentang" aria-label="Tentang Yanmu"></button>
+  <button type="button" data-go="perjalanan" aria-label="Perjalanan Yanmu"></button>
+</nav>
 
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
   <div class="gate-box">
@@ -40,10 +45,9 @@
   <a class="logo" href="#top" aria-label="Yanmu"><img src="assets/image/logo.png" alt="Yanmu"></a>
   <nav id="nav" aria-label="Menu utama">
     <a href="#tentang" data-i18n="nav.about">Tentang Kami</a>
-    <a href="#produk" data-i18n="nav.products">Produk</a>
+    <a href="produk.html" data-i18n="nav.products">Produk</a>
     <a href="#media" data-i18n="nav.media">Media dan Publikasi</a>
     <a href="#karir" data-i18n="nav.career">Karir</a>
-    <a href="#kontak" class="nav-contact" data-i18n="btn.contact">Hubungi Kami</a>
   </nav>
   <div class="tools">
     <span class="age">21+</span>
@@ -70,17 +74,59 @@
     <a class="scroll-cue" href="#tentang" data-i18n="scroll">Gulir untuk menjelajah</a>
   </section>
 
-  <section class="block" id="tentang">
-    <h2 data-i18n="about.h">Tentang Yanmu</h2>
-    <div class="cols">
-      <div>
-        <p data-i18n="about.p1">Perjalanan PT Arta Rinis Sejahtera di industri tembakau sejak 2010. Berawal dari memasok tembakau nusantara, hingga kini menghadirkan produk Sigaret Kretek yang mewarisi cita rasa rokok nusantara.</p>
+  <!-- SLIDE 2: Tentang Yanmu (ditahan di layar; foto cengkih terbuka seperti iris, kalimat menyala per kata) -->
+  <section class="slide about" id="tentang" data-slide="about">
+    <div class="slide-pin">
+      <div class="s2-photo" aria-hidden="true"><i></i></div>
+      <div class="s2-shade" aria-hidden="true"></div>
+      <div class="s2-in">
+        <p class="kicker" data-i18n="nav.about">Tentang Kami</p>
+        <h2 data-i18n="about.h">Tentang Yanmu</h2>
+        <p class="s2-p" id="s2p" data-i18n="about.p1">Perjalanan PT Arta Rinis Sejahtera di industri tembakau sejak 2010. Berawal dari memasok tembakau nusantara, hingga kini menghadirkan produk Sigaret Kretek yang mewarisi cita rasa rokok nusantara.</p>
+        <div class="s2-cta"><a class="pill light" href="#perjalanan"><span data-i18n="j.next">Lihat perjalanan kami</span> <i aria-hidden="true">↓</i></a></div>
       </div>
-      <dl class="facts">
-        <div><dt data-i18n="f.founded">Berdiri</dt><dd>2010</dd></div>
-        <div><dt data-i18n="f.staff">Karyawan</dt><dd>10.000</dd></div>
-        <div><dt data-i18n="f.products">Produk</dt><dd>10</dd></div>
-      </dl>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: Perjalanan Yanmu (ditahan di layar; kartu bertangga bergeser saat di-scroll) -->
+  <section class="slide journey" id="perjalanan" data-slide="journey">
+    <div class="slide-pin">
+      <div class="s3-bg" aria-hidden="true"></div>
+      <div class="s3-head">
+        <p class="kicker" data-i18n="j.k">Perjalanan Yanmu</p>
+        <a class="pill light" href="#kontak"><span data-i18n="btn.contact">Hubungi Kami</span> <i aria-hidden="true">↗</i></a>
+      </div>
+      <div class="stage" id="stage">
+        <article class="card">
+          <div class="c-top"><span class="c-year">2010</span><span class="c-label" data-i18n="s1.l">Awal perjalanan</span></div>
+          <div class="c-bottom">
+            <h3 data-i18n="s1.t">Perjalanan Yanmu dimulai</h3>
+            <p data-i18n="s1.d">Dari 2010, mensuplai tembakau dari tangan petani ke industri.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="c-top"><span class="c-year">2026</span><span class="c-label" data-i18n="s2.l">Ekspansi bisnis</span></div>
+          <div class="c-bottom">
+            <h3 data-i18n="s2.t">PT Arta Rinis Sejahtera didirikan</h3>
+            <p data-i18n="s2.d">Pada 2026, untuk ekspansi bisnis.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="c-top"><span class="c-year" data-i18n="now">Kini</span><span class="c-label" data-i18n="s3.l">Produk Yanmu</span></div>
+          <div class="c-bottom">
+            <h3 data-i18n="s3.t">Merilis produk Yanmu</h3>
+            <p data-i18n="s3.d">Sigaret Kretek Tangan (SKT) isi 12 batang.</p>
+          </div>
+        </article>
+        <article class="card mystery">
+          <div class="c-top"><span class="c-year">2027</span><span class="c-label" data-i18n="s4.l">Inovasi</span></div>
+          <div class="c-bottom">
+            <h3 data-i18n="s4.t">Inovasi produk kretek baru</h3>
+            <p class="redact" aria-hidden="true"><b></b><b></b><b></b></p>
+            <span class="badge"><i class="dot" aria-hidden="true"></i><span data-i18n="soon">Coming Soon</span></span>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -94,7 +140,7 @@
             <thead><tr><th data-i18n="t.product">Produk</th><th data-i18n="t.type">Jenis</th><th data-i18n="t.pack">Isi</th></tr></thead>
             <tbody>
               <tr><td>Yanmu</td><td data-i18n="type.skt">Sigaret Kretek Tangan (SKT)</td><td data-i18n="n12">12 batang</td></tr>
-              <tr><td>COming soon</td><td data-i18n="type.skt">Coming Soon</td><td data-i18n="n12">12 batang</td></tr>
+              <tr><td data-i18n="soon">Coming Soon</td><td data-i18n="soon">Coming Soon</td><td data-i18n="soon">Coming Soon</td></tr>
             </tbody>
           </table>
         </div>
@@ -102,6 +148,7 @@
       </div>
     </div>
   </section>
+
   <section class="block alt" id="karir">
     <h2 data-i18n="career.h">Karir</h2>
     <div class="cols">
@@ -126,9 +173,6 @@
   <small>© 2010 PT Arta Rinis Sejahtera. <span data-i18n="rights">Seluruh hak cipta dilindungi.</span></small>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
 <script src="js/main.js" defer></script>
-<script src="js/fx.js" defer></script>
 </body>
-
 </html>

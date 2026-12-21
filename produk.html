@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produk – Yanmu Sigaret</title>
+<meta name="description" content="Produk Yanmu Sigaret Kretek Tangan (SKT) isi 12 batang dari PT Arta Rinis Sejahtera, Kudus. Khusus untuk perokok dewasa usia 21 tahun ke atas.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/produk.css">
+</head>
+<body class="page-produk">
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-box">
+    <img src="assets/image/logo.png" alt="Yanmu" class="gate-logo">
+    <h1 id="gate-title" data-i18n="gate.h">Situs ini khusus untuk perokok dewasa</h1>
+    <p data-i18n="gate.p">Anda harus berusia 21 tahun atau lebih untuk melanjutkan.</p>
+    <div class="gate-btns">
+      <button type="button" class="pill solid" id="yes" data-i18n="gate.yes">Saya 21 tahun atau lebih</button>
+      <button type="button" class="pill" id="no" data-i18n="gate.no">Saya di bawah 21 tahun</button>
+    </div>
+    <p id="deny" data-i18n="gate.deny">Maaf, Anda belum dapat mengakses situs ini.</p>
+  </div>
+</div>
+
+<header class="site-header solid" id="header">
+  <a class="logo" href="index.html" aria-label="Yanmu"><img src="assets/image/logo.png" alt="Yanmu"></a>
+  <nav id="nav" aria-label="Menu utama">
+    <a href="index.html#tentang" data-i18n="nav.about">Tentang Kami</a>
+    <a href="produk.html" aria-current="page" data-i18n="nav.products">Produk</a>
+    <a href="index.html#media" data-i18n="nav.media">Media dan Publikasi</a>
+    <a href="index.html#karir" data-i18n="nav.career">Karir</a>
+  </nav>
+  <div class="tools">
+    <span class="age">21+</span>
+    <div class="lang" role="group" aria-label="Bahasa / Language">
+      <button type="button" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="pill ghost" href="#kontak"><span data-i18n="btn.contact">Hubungi Kami</span> <i aria-hidden="true">↗</i></a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="pr" aria-labelledby="pr-title">
+    <div class="pr-wrap">
+
+      <div class="pr-head">
+        <h1 id="pr-title" data-i18n="pr.h">Warisan yang terus berkembang</h1>
+        <p data-i18n="pr.sub">Dari kretek tangan yang kami linting sepenuh hati, hingga inovasi yang sedang kami siapkan.</p>
+      </div>
+
+      <div class="pr-bar">
+        <div class="chips" id="chips" role="group" aria-label="Filter produk">
+          <button type="button" class="chip on" data-f="all" aria-pressed="true" data-i18n="f.all">Semua</button>
+          <button type="button" class="chip" data-f="skt" aria-pressed="false" data-i18n="f.skt">Kretek Tangan</button>
+          <button type="button" class="chip" data-f="soon" aria-pressed="false" data-i18n="f.soon">Segera Hadir</button>
+        </div>
+        <p class="count" aria-live="polite"><b id="cNow">1</b><span> / </span><span id="cAll">2</span> <span data-i18n="pr.unit">Produk</span></p>
+      </div>
+
+      <div class="car" id="car" role="region" aria-roledescription="carousel" aria-label="Produk Yanmu" tabindex="0">
+        <ul class="track" id="track">
+          <li class="item" data-cat="skt" data-name="Yanmu">
+            <div class="box"><img src="assets/image/produk-yanmu.png" alt="Kemasan Yanmu Sigaret Kretek Tangan isi 12 batang" width="760" height="899" draggable="false"></div>
+            <div class="info">
+              <div class="txt">
+                <h2>Yanmu</h2>
+                <p data-i18n="y.d">Kretek tangan isi 12 batang.</p>
+              </div>
+              <button type="button" class="btn-detail" data-open="yanmu"><span data-i18n="btn.detail">Detail</span> <i aria-hidden="true">→</i></button>
+            </div>
+          </li>
+          <li class="item soon" data-cat="soon" data-name="Coming Soon">
+            <div class="box"><img src="assets/image/produk-segera.png" alt="Kemasan misterius Yanmu, segera hadir" width="760" height="899" draggable="false"></div>
+            <div class="info">
+              <div class="txt">
+                <h2 data-i18n="soon">Coming Soon</h2>
+                <p data-i18n="c.d">Produk kretek baru sedang disiapkan.</p>
+              </div>
+              <button type="button" class="btn-detail" data-open="soon"><span data-i18n="btn.detail">Detail</span> <i aria-hidden="true">→</i></button>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pr-ctrl">
+        <div class="arrows">
+          <button type="button" class="arrow" id="prev" aria-label="Sebelumnya" data-i18n-aria="a.prev"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="arrow" id="next" aria-label="Berikutnya" data-i18n-aria="a.next"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="pdots" id="pdots" aria-hidden="true"></div>
+      </div>
+
+      <p class="pr-note" data-i18n="prod.note">Seluruh produk hanya untuk usia 21 tahun ke atas.</p>
+    </div>
+  </section>
+</main>
+
+<!-- Modal detail -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button type="button" class="modal-x" data-close aria-label="Tutup" data-i18n-aria="a.close">×</button>
+    <div class="m-img"><img id="mImg" src="" alt=""></div>
+    <div class="m-body">
+      <p class="kicker" id="mKick"></p>
+      <h2 id="mTitle"></h2>
+      <p class="m-desc" id="mDesc"></p>
+      <dl class="m-facts" id="mFacts"></dl>
+      <p class="m-note" data-i18n="prod.note">Seluruh produk hanya untuk usia 21 tahun ke atas.</p>
+    </div>
+  </div>
+</div>
+
+<footer class="foot" id="kontak">
+  <div class="foot-grid">
+    <div>
+      <img src="assets/image/logo.png" alt="Yanmu" class="foot-logo">
+      <p>PT Arta Rinis Sejahtera</p>
+    </div>
+    <div>
+      <h3 data-i18n="contact.h">Kontak</h3>
+      <p>5VJG+QF6, KIHT Blok N, Megawon, Kec. Jati, Kabupaten Kudus, Jawa Tengah 59342<br>(0291) 555 0123<br>info@yanmu.co.id</p>
+    </div>
+  </div>
+  <p class="warn" data-i18n="warn">PERINGATAN: MEROKOK DAPAT MENYEBABKAN KANKER, SERANGAN JANTUNG, IMPOTENSI, DAN GANGGUAN KEHAMILAN DAN JANIN.</p>
+  <small>© 2010 PT Arta Rinis Sejahtera. <span data-i18n="rights">Seluruh hak cipta dilindungi.</span></small>
+</footer>
+
+<script src="js/produk.js" defer></script>
+</body>
+</html>
